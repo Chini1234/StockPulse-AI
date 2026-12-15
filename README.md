@@ -181,3 +181,5 @@ npm run dev
 ```
 
 Open the local URL displayed by Vite in your browser.
+
+http://localhost:5174/**
