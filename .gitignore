@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# ML model files
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
